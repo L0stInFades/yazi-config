@@ -1,0 +1,93 @@
+# ♡ Femboy Kawaii Theme ♡
+
+[manager]
+cwd = { fg = "#f5a9d3" }
+hovered = { fg = "#1a1a2e", bg = "#f5a9d3", bold = true }
+preview_hovered = { underline = true }
+find_keyword = { fg = "#ff6eb4", bold = true }
+find_position = { fg = "#dda0dd", italic = true }
+marker_selected = { fg = "#ff6eb4", bg = "#ff6eb4" }
+marker_copied = { fg = "#98d8c8", bg = "#98d8c8" }
+marker_cut = { fg = "#f7b2d9", bg = "#f7b2d9" }
+tab_active = { fg = "#1a1a2e", bg = "#f5a9d3" }
+tab_inactive = { fg = "#b8a9c9", bg = "#2d2d44" }
+tab_width = 1
+border_symbol = "│"
+border_style = { fg = "#dda0dd" }
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "#f5a9d3", bg = "#1a1a2e" }
+mode_normal = { fg = "#1a1a2e", bg = "#f5a9d3", bold = true }
+mode_select = { fg = "#1a1a2e", bg = "#b8a9c9", bold = true }
+mode_unset = { fg = "#1a1a2e", bg = "#7eb8da", bold = true }
+progress_label = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#f5a9d3", bg = "#2d2d44" }
+progress_error = { fg = "#ff6b6b", bg = "#2d2d44" }
+permissions_t = { fg = "#f5a9d3" }
+permissions_r = { fg = "#b8a9c9" }
+permissions_w = { fg = "#f7b2d9" }
+permissions_x = { fg = "#98d8c8" }
+permissions_s = { fg = "#7eb8da" }
+
+[input]
+border = { fg = "#dda0dd" }
+title = { fg = "#f5a9d3" }
+value = { fg = "#ffffff" }
+selected = { reversed = true }
+
+[select]
+border = { fg = "#dda0dd" }
+active = { fg = "#f5a9d3" }
+inactive = { fg = "#b8a9c9" }
+
+[tasks]
+border = { fg = "#dda0dd" }
+title = { fg = "#f5a9d3" }
+hovered = { underline = true }
+
+[which]
+mask = { bg = "#1a1a2e" }
+cand = { fg = "#f5a9d3" }
+rest = { fg = "#b8a9c9" }
+desc = { fg = "#dda0dd" }
+separator = " ♡ "
+separator_style = { fg = "#ff6eb4" }
+
+[help]
+on = { fg = "#f5a9d3" }
+exec = { fg = "#b8a9c9" }
+desc = { fg = "#dda0dd" }
+hovered = { bg = "#2d2d44", bold = true }
+footer = { fg = "#f5a9d3", bg = "#1a1a2e" }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "#f7b2d9" },
+  { mime = "video/*", fg = "#ff6eb4" },
+  { mime = "audio/*", fg = "#dda0dd" },
+  { mime = "application/zip", fg = "#b8a9c9" },
+  { mime = "application/gzip", fg = "#b8a9c9" },
+  { mime = "application/x-tar", fg = "#b8a9c9" },
+  { mime = "application/x-bzip*", fg = "#b8a9c9" },
+  { mime = "application/x-xz", fg = "#b8a9c9" },
+  { mime = "application/x-7z-compressed", fg = "#b8a9c9" },
+  { mime = "application/x-rar", fg = "#b8a9c9" },
+  { name = "*.md", fg = "#7eb8da" },
+  { name = "*.txt", fg = "#98d8c8" },
+  { name = "*.sh", fg = "#98d8c8" },
+  { name = "*.py", fg = "#f7b2d9" },
+  { name = "*.rs", fg = "#ff6eb4" },
+  { name = "*.go", fg = "#7eb8da" },
+  { name = "*.js", fg = "#f5a9d3" },
+  { name = "*.ts", fg = "#dda0dd" },
+  { name = "*.json", fg = "#b8a9c9" },
+  { name = "*.toml", fg = "#f5a9d3" },
+  { name = "*.yaml", fg = "#f5a9d3" },
+  { name = "*.yml", fg = "#f5a9d3" },
+  { name = "*", fg = "#e8e8e8" },
+]
+
+[icon]
+rules = []
